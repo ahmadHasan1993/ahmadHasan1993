@@ -6,12 +6,9 @@ Computer Science student at Ruhr University Bochum.
 
 - C
 - Java
-- Python
 - OCaml
-- Assembly
 - Spring Boot
 - Flutter
-- Git
 
 ## Projects
 
